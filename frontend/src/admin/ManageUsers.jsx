@@ -1,0 +1,1 @@
+export default function ManageUsers(){return <div><div className="admin-heading"><div><span>Accounts</span><h1>Users</h1></div></div><div className="empty-state"><h4>User listing API not implemented</h4><p>The backend does not expose a registered-users list endpoint.</p></div></div>}

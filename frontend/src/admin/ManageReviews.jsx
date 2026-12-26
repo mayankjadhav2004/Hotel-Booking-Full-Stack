@@ -1,0 +1,1 @@
+export default function ManageReviews(){return <div><div className="admin-heading"><div><span>Guest feedback</span><h1>Reviews</h1></div></div><div className="empty-state"><h4>Review management API not implemented</h4><p>Public review listing and authenticated review creation exist, but admin review management endpoints do not.</p></div></div>}
